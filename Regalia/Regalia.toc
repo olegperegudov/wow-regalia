@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Regalia
+## Notes: A bar under the minimap, or where you drag it: switch spec, pick a gear set of that spec. Switching spec puts on its top set. Right-click or /regalia: settings.
+## Author: Oleg
+## Version: 3.3.0
+## SavedVariablesPerCharacter: RegaliaDB
+## X-Website: https://github.com/olegperegudov/wow-regalia
+## IconTexture: Interface\Icons\INV_Chest_Plate04
+
+Regalia.lua
+Options.lua
